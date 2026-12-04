@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hola, soy Omar Patiño
 
-<!--
-**omarpatino2108/omarpatino2108** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de Desarrollo de Software en la UnADM (México). Hago páginas y aplicaciones web para consultorios y negocios pequeños. Trabajo en remoto.
 
-Here are some ideas to get you started:
+## Proyectos demo
+| Proyecto | Qué resuelve | Ver |
+|---|---|---|
+| Agenda de consultorio | Citas sin empalmes | [Demo](https://omarpatino2108.github.io/agenda-consultorio/) |
+| Landing para negocio | Servicios y solicitud de cita | [Demo](https://omarpatino2108.github.io/landing-negocio/) |
+| Punto de venta | Ventas e inventario | [Demo](https://omarpatino2108.github.io/punto-de-venta/) |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Herramientas
+HTML, CSS, JavaScript, React, Next.js, Tailwind, Prisma, Supabase
+
+## Contacto
+omarsashevivi@gmail.com
